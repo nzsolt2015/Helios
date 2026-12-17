@@ -1,5 +1,9 @@
 # HELIOS Sportegyesület Szolnok – emlékoldal
 
-A szolnoki HELIOS Sportegyesület (setarepul.hu) megújított, mobilbarát emlékoldala képgalériával.
+A szolnoki HELIOS Sportegyesület (setarepul.hu) megújított, mobilbarát emlékoldala képgalériával és eseményalbumokkal.
 
-Statikus oldal: `index.html` és a `kepek/` mappa. Build nem kell, a Vercel vagy bármely tárhely közvetlenül kiszolgálja.
+- `index.html` – az oldal
+- `kepek/` – nyilvános képek (galéria, 1999-es események, klubélet)
+- `zart/` – a 2006-os klubesemények képei titkosítva (AES-GCM, jelszóval nyithatók meg az oldalon)
+
+Statikus oldal, build nem kell.

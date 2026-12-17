@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>HELIOS Sportegyesület Szolnok – emlékoldal</title>
-<meta name="description" content="A szolnoki HELIOS Sportegyesület emlékoldala: hőlégballon, helikopter, légifotózás – képek 1999 és 2004 között.">
+<meta name="description" content="A szolnoki HELIOS Sportegyesület emlékoldala: hőlégballon, helikopter, légifotózás, klubélet – képek 1999 és 2006 között.">
 <meta property="og:title" content="HELIOS Sportegyesület Szolnok – emlékoldal">
 <meta property="og:description" content="Emlékek a felhők fölül: hőlégballon, helikopter, légifotózás.">
 <meta property="og:image" content="kepek/foto33.jpg">
@@ -76,7 +76,7 @@ nav.mob a{padding:12px 0;border-bottom:1px solid #ECE7DC}nav.mob a:last-child{bo
 .klub li span:last-child{color:#F59A63;font-weight:600}
 .klub .pics{display:grid;grid-template-columns:1fr 1fr;gap:12px}
 .klub .pics img{width:100%;aspect-ratio:1/1;object-fit:cover;border-radius:16px}
-.klub .pics img:last-child{grid-column:1/3;aspect-ratio:2/1}
+.klub .pics figure:last-child{grid-column:1/3}.klub .pics figure:last-child img{aspect-ratio:2/1}
 
 .facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
 .fact{background:#fff;border:1px solid #ECE7DC;border-radius:20px;padding:28px;display:flex;flex-direction:column;gap:10px}
@@ -96,6 +96,45 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
 .rb{width:48px;height:48px;flex:none;border-radius:999px;border:1px solid #3A4A63;background:#14233A;color:#fff;cursor:pointer;display:flex;align-items:center;justify-content:center}
 .rb:hover{background:#22344F}
 .lb .x{position:absolute;top:14px;right:14px}
+.lb{z-index:70}
+
+.albums{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:20px}
+.album{display:flex;flex-direction:column;text-align:left;padding:0;border:1px solid #ECE7DC;border-radius:20px;overflow:hidden;background:#fff;cursor:pointer;font:inherit;color:inherit}
+.album:hover{border-color:#C2410C}.album:focus-visible{outline:3px solid #C2410C;outline-offset:2px}
+.album .cov{position:relative;aspect-ratio:4/3;background:#E3EAF2;display:grid;grid-template-columns:2fr 1fr;grid-template-rows:1fr 1fr;gap:2px}
+.album .cov img{width:100%;height:100%;object-fit:cover}
+.album .cov img:first-child{grid-row:1/3}
+.album .cov.lock{display:flex;align-items:center;justify-content:center;background:#0E1A2B;color:#F59A63}
+.album .meta{padding:16px 18px 18px;display:flex;flex-direction:column;gap:2px}
+.album .meta b{font:600 19px/1.25 'Space Grotesk',sans-serif}
+.album .meta small{font-size:14px;color:#4A5568}
+.chip{position:absolute;top:10px;left:10px;background:rgba(14,26,43,.8);color:#fff;font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.note{font-size:14px;color:#4A5568;background:#fff;border:1px solid #ECE7DC;border-radius:14px;padding:12px 16px}
+
+.modal{position:fixed;inset:0;z-index:60;background:#F7F5F0;display:none;flex-direction:column;overflow:auto}
+.modal.open{display:flex}
+.modal .top{position:sticky;top:0;z-index:2;background:rgba(247,245,240,.97);border-bottom:1px solid #E3DED3}
+.modal .top .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;padding-top:12px;padding-bottom:12px}
+.modal .top h2{font-size:clamp(22px,3vw,30px)}
+.modal .top small{display:block;color:#4A5568;font-size:14px}
+.closebtn{min-height:44px;padding:10px 18px;border-radius:999px;border:1px solid #D6D0C4;background:#fff;font:600 15px Inter,sans-serif;cursor:pointer;display:flex;align-items:center;gap:6px;color:#0E1A2B}
+.modal .body{padding-top:24px;padding-bottom:48px;display:flex;flex-direction:column;gap:16px}
+.gal.alb .tile{background:#DDE3EA}
+
+.pw{position:fixed;inset:0;z-index:80;background:rgba(8,14,24,.7);display:none;align-items:center;justify-content:center;padding:16px}
+.pw.open{display:flex}
+.pw form{background:#fff;border-radius:20px;padding:28px;max-width:380px;width:100%;display:flex;flex-direction:column;gap:14px}
+.pw h3{font-size:22px}.pw p{font-size:15px;color:#3B4658}
+.pw label{font-size:14px;font-weight:600}
+.pw input{font:17px Inter,sans-serif;padding:12px 14px;border:1px solid #C9C2B4;border-radius:12px;width:100%}
+.pw input:focus{outline:3px solid #FBE3D4;border-color:#C2410C}
+.pw .err{color:#B91C1C;font-size:14px;min-height:20px}
+.pw .row2{display:flex;gap:10px;justify-content:flex-end}
+.pw button{min-height:44px;padding:10px 20px;border-radius:999px;font:600 15px Inter,sans-serif;cursor:pointer;border:1px solid #D6D0C4;background:#fff;color:#0E1A2B}
+.pw button[type=submit]{background:#C2410C;border-color:#C2410C;color:#fff}
+
+.capfig{margin:0;display:flex;flex-direction:column;gap:6px}
+.capfig figcaption{font-size:14px;color:#C9D2DE}
 
 @media (max-width:900px){.gal{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media (max-width:820px){nav.main{display:none}.burger{display:inline-flex}nav.mob.open{display:flex}}
@@ -112,21 +151,21 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
 <span><b>HELIOS</b><small>Sportegyesület Szolnok</small></span>
 </a>
 <nav class="main" aria-label="Főmenü">
-<a href="#tortenet">Történetünk</a><a href="#galeria">Képgaléria</a><a href="#klubelet">Klubélet</a><a href="#erdekessegek">Érdekességek</a>
+<a href="#tortenet">Történetünk</a><a href="#galeria">Képgaléria</a><a href="#esemenyek">Események</a><a href="#erdekessegek">Érdekességek</a>
 </nav>
 <button class="burger" type="button" aria-label="Menü" aria-expanded="false" aria-controls="mobnav">
 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#0E1A2B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
 </button>
 </div>
 <nav class="mob" id="mobnav" aria-label="Mobil menü">
-<a href="#tortenet">Történetünk</a><a href="#galeria">Képgaléria</a><a href="#klubelet">Klubélet</a><a href="#erdekessegek">Érdekességek</a>
+<a href="#tortenet">Történetünk</a><a href="#galeria">Képgaléria</a><a href="#esemenyek">Események</a><a href="#erdekessegek">Érdekességek</a>
 </nav>
 </header>
 
 <main>
 <section id="top" class="wrap hero">
 <div class="txt">
-<span class="badge">Emlékoldal · 1999–2004</span>
+<span class="badge">Emlékoldal · 1999–2006</span>
 <h1>Emlékek a felhők fölül.</h1>
 <p class="lead muted">A szolnoki HELIOS Sportegyesület hőlégballonnal, helikopterrel és sárkányrepülővel járta az eget, sétarepüléseket és légifotózást vállalt a Balatonnál. Az egyesület ma már nem működik – ez az oldal az emlékeit őrzi.</p>
 <div class="btns"><a class="btn btn-p" href="#galeria">Képgaléria megtekintése</a><a class="btn btn-s" href="#tortenet">Történetünk</a></div>
@@ -162,20 +201,22 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
 <section class="wrap klub">
 <div class="txt">
 <h2>Klubélet</h2>
-<p style="color:#C9D2DE">Ballonos találkozók, első repülések utáni „avatások”, és sok ballon kis helyen. Néhány esemény a régi oldal krónikájából:</p>
-<ul>
-<li><span>Balatonkiliti</span><span>1999</span></li>
-<li><span>Szekszárd</span><span>1999</span></li>
-<li><span>Tiszaújváros</span><span>ballonos találkozó</span></li>
-</ul>
+<p style="color:#C9D2DE">Ballonos találkozók és versenyek, első repülések utáni „avatások”, közös esték – és sok ballon kis helyen. Az események képei lent, az albumokban nézhetők meg.</p>
+<div class="btns"><a class="btn btn-p" href="#esemenyek">Események és albumok</a></div>
 </div>
 <div class="pics">
-<img src="kepek/foto30.jpg" alt="Felfűtés: a ballon töltése" loading="lazy">
-<img src="kepek/foto31.jpg" alt="A 16-os kosár emelkedik" loading="lazy">
-<img src="kepek/foto13.jpg" alt="Közös fotó a helikopter előtt" loading="lazy">
+<figure class="capfig"><img src="kepek/klubelet/elso-repules-utan.jpg" alt="Első repülés után" loading="lazy"><figcaption>Első repülés után</figcaption></figure>
+<figure class="capfig"><img src="kepek/klubelet/avatas-kozben.jpg" alt="Avatás közben" loading="lazy"><figcaption>Avatás közben</figcaption></figure>
+<figure class="capfig"><img src="kepek/foto29.jpg" alt="Sok ballon kis helyen" loading="lazy"><figcaption>Sok ballon kis helyen</figcaption></figure>
 </div>
 </section>
 </div>
+
+<section id="esemenyek" class="wrap sec" style="gap:24px">
+<div class="intro"><h2>Események</h2><p class="muted">Ballonos találkozók és klubesemények a régi honlap krónikájából. Válasszon egy albumot.</p></div>
+<div class="albums"></div>
+<p class="note">Az 1999-es események képeinek nagy méretű változata nem került fel annak idején a honlapra, ezekből csak a kis előnézeti képek maradtak meg – ezért kissé elmosódottak. A zárt albumok jelszóval nyithatók meg.</p>
+</section>
 
 <section id="erdekessegek" class="wrap sec">
 <h2>A repülés hőskorából</h2>
@@ -198,8 +239,26 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
 </div>
 </div>
 
+<div class="modal" id="album" role="dialog" aria-modal="true" aria-labelledby="albTitle">
+<div class="top"><div class="wrap"><div><h2 id="albTitle"></h2><small id="albSub"></small></div>
+<button class="closebtn" type="button" id="albClose"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>Vissza</button></div></div>
+<div class="wrap body"><div class="gal alb" id="albGrid"></div></div>
+</div>
+
+<div class="pw" id="pw">
+<form id="pwForm" autocomplete="off">
+<h3>Zárt album</h3>
+<p>Ez az album baráti összejövetel képeit tartalmazza, ezért jelszóval védett.</p>
+<label for="pwIn">Jelszó</label>
+<input id="pwIn" type="password" inputmode="text" autocomplete="off" required>
+<div class="err" id="pwErr" role="alert"></div>
+<div class="row2"><button type="button" id="pwCancel">Mégse</button><button type="submit" id="pwOk">Megnyitás</button></div>
+</form>
+</div>
+
 <script>
 (function(){
+  /* ---------- Képgaléria ---------- */
   var P = [
    ['Folyó és város a helikopter ablakából','legi','2003. december'],
    ['A HA-MIK helikopter lebegés közben','heli','2004. május'],
@@ -237,10 +296,15 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
   ].map(function(p,i){return {src:'kepek/foto'+(i<9?'0':'')+(i+1)+'.jpg',title:p[0],cat:p[1],date:p[2]};});
   var CATS=[['all','Mind'],['ballon','Hőlégballon'],['heli','Helikopter'],['legi','Légifotó'],['leghajo','Léghajó']];
   var NAME={ballon:'Hőlégballon',heli:'Helikopter',legi:'Légifotó',leghajo:'Léghajó'};
-  var fbox=document.querySelector('.filters'), gal=document.querySelector('.gal');
-  var lb=document.querySelector('.lb'), lbImg=lb.querySelector('img'), lbT=lb.querySelector('.cap b'), lbM=lb.querySelector('.cap small');
-  var cat='all', list=P, cur=0, lastFocus=null;
+  var fbox=document.querySelector('.filters'), gal=document.querySelector('#galeria .gal');
+  var cat='all';
 
+  function tile(title, onclick){
+    var t=document.createElement('button'); t.type='button'; t.className='tile'; t.setAttribute('aria-label','Nagyítás: '+title);
+    var im=document.createElement('img'); im.alt=title; im.loading='lazy'; im.width=600; im.height=450;
+    var s=document.createElement('span'); s.textContent=title;
+    t.appendChild(im); t.appendChild(s); t.onclick=onclick; return {el:t,img:im};
+  }
   CATS.forEach(function(c){
     var n=c[0]==='all'?P.length:P.filter(function(p){return p.cat===c[0];}).length;
     var b=document.createElement('button'); b.type='button'; b.textContent=c[1]+' ('+n+')';
@@ -249,34 +313,134 @@ footer .wrap{padding-top:28px;padding-bottom:28px;display:flex;flex-wrap:wrap;ju
     fbox.appendChild(b);
   });
   function render(){
-    list=cat==='all'?P:P.filter(function(p){return p.cat===cat;});
+    var list=cat==='all'?P:P.filter(function(p){return p.cat===cat;});
+    var items=list.map(function(p){return {src:p.src,title:p.title,meta:NAME[p.cat]+(p.date?' · '+p.date:'')};});
     gal.innerHTML='';
-    list.forEach(function(p,i){
-      var t=document.createElement('button'); t.type='button'; t.className='tile'; t.setAttribute('aria-label','Nagyítás: '+p.title);
-      var im=document.createElement('img'); im.src=p.src; im.alt=p.title; im.loading='lazy'; im.width=600; im.height=450;
-      var s=document.createElement('span'); s.textContent=p.title;
-      t.appendChild(im); t.appendChild(s); t.onclick=function(){open(i);}; gal.appendChild(t);
-    });
+    list.forEach(function(p,i){var t=tile(p.title,function(){openLb(items,i);}); t.img.src=p.src; gal.appendChild(t.el);});
   }
+
+  /* ---------- Képnézegető ---------- */
+  var lb=document.querySelector('.lb'), lbImg=lb.querySelector('img'), lbT=lb.querySelector('.cap b'), lbM=lb.querySelector('.cap small');
+  var lbItems=[], cur=0, lastFocus=null, showToken=0;
   function show(){
-    var p=list[cur]; lbImg.src=p.src; lbImg.alt=p.title; lbT.textContent=p.title;
-    lbM.textContent=(cur+1)+' / '+list.length+' · '+NAME[p.cat]+(p.date?' · '+p.date:'');
+    var p=lbItems[cur], tok=++showToken;
+    lbT.textContent=p.title;
+    lbM.textContent=(cur+1)+' / '+lbItems.length+(p.meta?' · '+p.meta:'');
+    if(p.src){lbImg.src=p.src;}
+    else{lbImg.removeAttribute('src'); p.load().then(function(u){if(tok===showToken) lbImg.src=u;});}
+    lbImg.alt=p.title;
   }
-  function open(i){lastFocus=document.activeElement; cur=i; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; lb.querySelector('.x').focus();}
-  function close(){lb.classList.remove('open'); document.body.style.overflow=''; if(lastFocus) lastFocus.focus();}
-  function step(d){cur=(cur+d+list.length)%list.length; show();}
-  lb.querySelector('.x').onclick=close;
+  function openLb(items,i){lbItems=items; lastFocus=document.activeElement; cur=i; show(); lb.classList.add('open'); document.body.style.overflow='hidden'; lb.querySelector('.x').focus();}
+  function closeLb(){lb.classList.remove('open'); if(!album.classList.contains('open')) document.body.style.overflow=''; if(lastFocus) lastFocus.focus();}
+  function step(d){cur=(cur+d+lbItems.length)%lbItems.length; show();}
+  lb.querySelector('.x').onclick=closeLb;
   lb.querySelector('.prev').onclick=function(){step(-1);};
   lb.querySelector('.next').onclick=function(){step(1);};
-  lb.addEventListener('click',function(e){if(e.target===lb) close();});
-  document.addEventListener('keydown',function(e){
-    if(!lb.classList.contains('open')) return;
-    if(e.key==='Escape') close(); else if(e.key==='ArrowLeft') step(-1); else if(e.key==='ArrowRight') step(1);
-  });
+  lb.addEventListener('click',function(e){if(e.target===lb) closeLb();});
   var sx=null;
   lb.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;},{passive:true});
   lb.addEventListener('touchend',function(e){if(sx===null)return; var dx=e.changedTouches[0].clientX-sx; if(Math.abs(dx)>50) step(dx<0?1:-1); sx=null;});
 
+  /* ---------- Események / albumok ---------- */
+  function seq(dir,n,dups){var a=[];for(var i=1;i<=n;i++){var d=dups&&dups[i]; a.push(d?{src:'kepek/'+d+'.jpg',small:false}:{src:'kepek/esemenyek/'+dir+'/'+(i<10?'0':'')+i+'.jpg',small:true});}return a;}
+  var SMALL='csak kis méretben maradt fenn';
+  var PUBLIC=[
+    {id:'balatonkiliti',title:'Balatonkiliti',date:'1999',items:seq('balatonkiliti',25,{1:'foto29',4:'foto28',11:'foto30',12:'foto31',13:'foto32',16:'foto33'})},
+    {id:'szekszard',title:'Szekszárd kupa',date:'1999',items:seq('szekszard',17)},
+    {id:'tiszaujvaros',title:'Tiszaújváros',date:'ballonos találkozó',items:seq('tiszaujvaros',12,{8:'foto18'})}
+  ];
+  var LOCKED=[
+    {id:'david',title:'Baráti összejövetel',date:'2006. június 10.',n:137},
+    {id:'tiszapuspoki',title:'Tiszapüspöki',date:'2006. július 1.',n:29}
+  ];
+  var albBox=document.querySelector('.albums'), album=document.getElementById('album'),
+      albGrid=document.getElementById('albGrid'), albTitle=document.getElementById('albTitle'), albSub=document.getElementById('albSub');
+  var albLast=null;
+
+  PUBLIC.forEach(function(a){
+    var b=document.createElement('button'); b.type='button'; b.className='album';
+    var cov=document.createElement('div'); cov.className='cov';
+    [0,1,2].forEach(function(k){var im=document.createElement('img'); im.src=a.items[k].src; im.alt=''; im.loading='lazy'; cov.appendChild(im);});
+    var meta=document.createElement('div'); meta.className='meta';
+    meta.innerHTML='<b></b><small></small>'; meta.querySelector('b').textContent=a.title; meta.querySelector('small').textContent=a.date+' · '+a.items.length+' kép';
+    b.appendChild(cov); b.appendChild(meta);
+    b.onclick=function(){openPublic(a);}; albBox.appendChild(b);
+  });
+  LOCKED.forEach(function(a){
+    var b=document.createElement('button'); b.type='button'; b.className='album';
+    b.innerHTML='<div class="cov lock"><span class="chip">Zárt album</span><svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg></div><div class="meta"><b></b><small></small></div>';
+    b.querySelector('b').textContent=a.title; b.querySelector('small').textContent=a.date+' · '+a.n+' kép · jelszóval';
+    b.onclick=function(){openLocked(a.id, b);}; albBox.appendChild(b); a.btn=b;
+  });
+
+  function openModal(title,sub){albLast=document.activeElement; albTitle.textContent=title; albSub.textContent=sub; albGrid.innerHTML=''; album.classList.add('open'); album.scrollTop=0; document.body.style.overflow='hidden'; document.getElementById('albClose').focus();}
+  function closeModal(){album.classList.remove('open'); document.body.style.overflow=''; if(albLast) albLast.focus();}
+  document.getElementById('albClose').onclick=closeModal;
+
+  function openPublic(a){
+    openModal(a.title+(a.date==='1999'?' 1999':''), a.date+' · '+a.items.length+' kép');
+    var items=a.items.map(function(it,i){return {src:it.src,title:a.title+' – '+(i+1)+'. kép',meta:it.small?SMALL:''};});
+    a.items.forEach(function(it,i){var t=tile(items[i].title,function(){openLb(items,i);}); t.img.src=it.src; albGrid.appendChild(t.el);});
+  }
+
+  /* ---------- Titkosított albumok ---------- */
+  var KEY=null, MAN=null, cache={};
+  function b64(s){var b=atob(s),u=new Uint8Array(b.length);for(var i=0;i<b.length;i++)u[i]=b.charCodeAt(i);return u;}
+  function dec(buf){var u=new Uint8Array(buf); return crypto.subtle.decrypt({name:'AES-GCM',iv:u.slice(0,12)},KEY,u.slice(12));}
+  function derive(pw){
+    return fetch('zart/kulcs.json').then(function(r){return r.json();}).then(function(k){
+      return crypto.subtle.importKey('raw',new TextEncoder().encode(pw),'PBKDF2',false,['deriveKey']).then(function(base){
+        return crypto.subtle.deriveKey({name:'PBKDF2',salt:b64(k.salt),iterations:k.iter,hash:'SHA-256'},base,{name:'AES-GCM',length:256},false,['decrypt']);
+      });
+    });
+  }
+  function unlock(pw){
+    return derive(pw).then(function(key){
+      KEY=key; return fetch('zart/manifest.bin').then(function(r){return r.arrayBuffer();}).then(dec);
+    }).then(function(buf){MAN=JSON.parse(new TextDecoder().decode(buf)); return MAN;});
+  }
+  function img(name){
+    if(cache[name]) return cache[name];
+    cache[name]=fetch('zart/'+name+'.bin').then(function(r){return r.arrayBuffer();}).then(dec)
+      .then(function(b){return URL.createObjectURL(new Blob([b],{type:'image/jpeg'}));});
+    return cache[name];
+  }
+  var pw=document.getElementById('pw'), pwIn=document.getElementById('pwIn'), pwErr=document.getElementById('pwErr'), pwOk=document.getElementById('pwOk'), want=null, pwLast=null;
+  function openLocked(id,btn){
+    if(MAN){showLocked(id);return;}
+    want=id; pwLast=btn; pwErr.textContent=''; pwIn.value=''; pw.classList.add('open'); setTimeout(function(){pwIn.focus();},30);
+  }
+  function closePw(){pw.classList.remove('open'); if(pwLast) pwLast.focus();}
+  document.getElementById('pwCancel').onclick=closePw;
+  pw.addEventListener('click',function(e){if(e.target===pw) closePw();});
+  document.getElementById('pwForm').addEventListener('submit',function(e){
+    e.preventDefault();
+    if(!window.crypto||!crypto.subtle){pwErr.textContent='Ez a böngésző nem tudja megnyitni a zárt albumot.';return;}
+    pwOk.disabled=true; pwErr.textContent='Ellenőrzés…';
+    unlock(pwIn.value).then(function(){
+      pwOk.disabled=false; pw.classList.remove('open');
+      MAN.albums.forEach(function(m){LOCKED.forEach(function(l){if(l.id===m.id&&l.btn){l.btn.querySelector('b').textContent=m.title; l.btn.querySelector('.chip').textContent='Feloldva';}});});
+      showLocked(want);
+    }).catch(function(){KEY=null; pwOk.disabled=false; pwErr.textContent='Hibás jelszó. Próbálja újra.'; pwIn.select();});
+  });
+  function showLocked(id){
+    var m=MAN.albums.filter(function(x){return x.id===id;})[0];
+    openModal(m.title, m.date+' · '+m.items.length+' kép');
+    var items=m.items.map(function(it,i){return {title:m.title+' – '+(i+1)+'. kép',meta:it.small?SMALL:m.date,load:function(){return img(it.f);}};});
+    var queue=[];
+    m.items.forEach(function(it,i){var t=tile(items[i].title,function(){openLb(items,i);}); albGrid.appendChild(t.el); queue.push([it.f+'t',t.img]);});
+    var running=0;
+    function next(){while(running<6&&queue.length){(function(q){running++; img(q[0]).then(function(u){q[1].src=u;}).catch(function(){}).then(function(){running--;next();});})(queue.shift());}}
+    next();
+  }
+
+  /* ---------- Billentyűzet, menü ---------- */
+  document.addEventListener('keydown',function(e){
+    if(lb.classList.contains('open')){
+      if(e.key==='Escape') closeLb(); else if(e.key==='ArrowLeft') step(-1); else if(e.key==='ArrowRight') step(1);
+    } else if(pw.classList.contains('open')){ if(e.key==='Escape') closePw(); }
+    else if(album.classList.contains('open')){ if(e.key==='Escape') closeModal(); }
+  });
   var burger=document.querySelector('.burger'), mob=document.getElementById('mobnav');
   burger.onclick=function(){var o=mob.classList.toggle('open'); burger.setAttribute('aria-expanded',o?'true':'false');};
   [].forEach.call(mob.querySelectorAll('a'),function(a){a.onclick=function(){mob.classList.remove('open'); burger.setAttribute('aria-expanded','false');};});
